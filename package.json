@@ -1,0 +1,35 @@
+{
+  "name": "genie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Genie — bring-your-own-helpdesk support copilot. Adapter framework over ticketing systems.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "telegram:set-webhook": "tsx src/scripts/set-webhook.ts",
+    "telegram:delete-webhook": "tsx src/scripts/delete-webhook.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
